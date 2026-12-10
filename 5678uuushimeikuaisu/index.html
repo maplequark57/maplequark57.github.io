@@ -1,0 +1,714 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5678uuu湿妹_5678uuu湿妹资源导航_5678uuu湿妹站点介绍</title>
+<meta name="description" content="5678uuu湿妹是一个面向网络资源检索爱好者的信息站点，本站梳理5678uuu湿妹的栏目结构、使用方式与常见疑问，帮助访问者快速了解这一资源入口的基本情况。">
+<meta name="keywords" content="5678uuu湿妹,资源导航,站点介绍,使用指南">
+<meta name="author" content="5678uuu湿妹">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="5678uuu湿妹_5678uuu湿妹资源导航_5678uuu湿妹站点介绍">
+<meta property="og:description" content="5678uuu湿妹站点栏目结构、使用方式与常见疑问的系统梳理。">
+<style>
+:root{
+  --brand:#2f4b7c;
+  --brand-2:#4a6fa5;
+  --accent:#e08a3c;
+  --accent-2:#f2b56b;
+  --ink:#1d2430;
+  --ink-2:#4a5464;
+  --line:#dce3ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --ok:#1f8a70;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,52,89,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.75rem 0;flex-wrap:nowrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--brand);letter-spacing:.5px;white-space:nowrap}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));display:inline-block}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+nav.main a{display:block;padding:.45rem .7rem;border-radius:8px;color:var(--ink-2);font-size:.92rem;font-weight:600;transition:background .2s,color .2s}
+nav.main a:hover,nav.main a:focus-visible{background:#eaf0f9;color:var(--brand);text-decoration:none}
+.toggle{display:none;background:#eaf0f9;border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;color:var(--brand);font-weight:700}
+
+/* hero */
+.hero{
+  position:relative;
+  background:
+    radial-gradient(900px 340px at 88% -10%,rgba(224,138,60,.20),transparent 62%),
+    linear-gradient(160deg,#243a61 0%,#2f4b7c 48%,#3d6099 100%);
+  color:#fff;overflow:hidden;
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:3.6rem 0 3.2rem}
+.hero .eyebrow{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:.2rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:1px;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.65rem,3.4vw,2.6rem);line-height:1.32;margin:0 0 1rem;font-weight:800;letter-spacing:.5px}
+.hero h1 span{color:var(--accent-2)}
+.hero p.lead{font-size:1.02rem;color:#dbe5f4;margin:0 0 1.6rem;max-width:38em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s,color .18s}
+.btn-primary{background:var(--accent);color:#2a1a06;box-shadow:0 8px 20px rgba(224,138,60,.32)}
+.btn-primary:hover{background:var(--accent-2);color:#2a1a06;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.hero-card{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.24);border-radius:18px;padding:1.4rem 1.5rem;backdrop-filter:blur(4px)}
+.hero-card h2{font-size:1.02rem;margin:0 0 .9rem;color:#fff;letter-spacing:.5px}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.65rem}
+.hero-card li{display:flex;gap:.6rem;font-size:.93rem;color:#e4ecf8;align-items:flex-start}
+.hero-card li b{color:var(--accent-2)}
+.tick{flex:0 0 auto;width:18px;height:18px;border-radius:50%;background:rgba(242,181,107,.25);color:var(--accent-2);display:grid;place-items:center;font-size:.72rem;margin-top:.32rem}
+
+/* sections */
+main{display:block}
+section.block{padding:3.4rem 0}
+section.block.alt{background:#fff;border-block:1px solid var(--line)}
+.sec-head{max-width:52rem;margin-bottom:1.9rem}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .6rem;color:var(--brand);letter-spacing:.5px;position:relative;padding-left:1rem}
+.sec-head h2::before{content:"";position:absolute;left:0;top:.28em;bottom:.28em;width:5px;border-radius:4px;background:linear-gradient(var(--brand-2),var(--accent))}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(31,52,89,.14);border-color:#c3d1e6}
+.card h3{margin:.2rem 0 .55rem;font-size:1.06rem;color:var(--brand)}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#eaf0f9;color:var(--brand);font-weight:800;font-size:.9rem;margin-bottom:.4rem}
+.tag-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.tag{border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.34rem .9rem;border-radius:999px;font-size:.85rem;font-weight:600;transition:all .18s}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* media / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split .figure{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split .figure img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .5s}
+.split .figure:hover img{transform:scale(1.04)}
+.split h2{font-size:clamp(1.3rem,2.3vw,1.75rem);color:var(--brand);margin:0 0 .8rem}
+.split p{color:var(--ink-2);margin:0 0 .9rem}
+.checklist{list-style:none;padding:0;margin:0;display:grid;gap:.55rem}
+.checklist li{display:flex;gap:.6rem;font-size:.95rem;color:var(--ink-2)}
+.checklist li::before{content:"✓";color:var(--ok);font-weight:800}
+
+/* cards with image */
+.tile{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;position:relative}
+.tile:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(31,52,89,.15)}
+.tile img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:filter .25s}
+.tile:hover img{filter:saturate(1.12)}
+.tile-body{padding:1.1rem 1.2rem 1.35rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tile-body h3{margin:0;font-size:1.02rem;color:var(--brand)}
+.tile-body p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1}
+.tile-meta{display:flex;align-items:center;gap:.75rem;font-size:.82rem;color:#6b7688;margin-top:.3rem;flex-wrap:wrap}
+.like-btn{background:#eaf0f9;border:1px solid var(--line);color:var(--brand);border-radius:999px;padding:.28rem .8rem;font-size:.82rem;font-weight:700;transition:all .18s}
+.like-btn:hover{background:#dbe7f8}
+.like-btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#2a1a06}
+.save-btn{background:transparent;border:1px solid var(--line);border-radius:999px;padding:.28rem .8rem;font-size:.82rem;font-weight:700;color:var(--ink-2);transition:all .18s}
+.save-btn[aria-pressed="true"]{background:var(--ok);border-color:var(--ok);color:#fff}
+
+/* stat band */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem .8rem;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.75rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;min-width:560px}
+th,td{padding:.85rem 1rem;text-align:left;font-size:.92rem;border-bottom:1px solid var(--line)}
+th{background:#eef3fa;color:var(--brand);font-weight:700;white-space:nowrap}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#f7fafd}
+
+/* search */
+.search-box{display:flex;gap:.6rem;margin-bottom:1.2rem;flex-wrap:wrap}
+.search-box input{flex:1 1 240px;padding:.7rem 1rem;border:1px solid var(--line);border-radius:999px;font-size:.95rem;background:#fff;color:var(--ink)}
+.search-box input::placeholder{color:#93a0b4}
+.hint{font-size:.86rem;color:#6b7688;margin-bottom:1rem}
+.hint b{color:var(--brand)}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:56rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);overflow:hidden}
+.faq summary{cursor:pointer;padding:1rem 1.2rem;font-weight:700;color:var(--brand);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.25rem;color:var(--accent);transition:transform .2s;line-height:1}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin:0;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+
+/* footer */
+footer.site{background:#1e3050;color:#c6d3e6;padding:2.8rem 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+footer.site h3{color:#fff;font-size:.98rem;margin:0 0 .8rem;letter-spacing:.5px}
+footer.site p{font-size:.9rem;margin:0 0 .8rem;color:#aab9d0}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+footer.site ul a{color:#c6d3e6;font-size:.9rem}
+footer.site ul a:hover{color:var(--accent-2)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#93a5c0}
+
+/* toast */
+#toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--brand);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;box-shadow:0 10px 26px rgba(31,52,89,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+#top-btn{position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(31,52,89,.3);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120}
+#top-btn.show{opacity:1;pointer-events:auto}
+#top-btn:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* modal */
+.modal-mask{position:fixed;inset:0;background:rgba(20,30,48,.55);display:none;place-items:center;z-index:300;padding:1rem}
+.modal-mask.open{display:grid}
+.modal{background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.8rem;box-shadow:0 24px 60px rgba(15,25,45,.35);position:relative}
+.modal h3{margin:0 0 .7rem;color:var(--brand);font-size:1.12rem}
+.modal p{margin:0 0 1.2rem;color:var(--ink-2);font-size:.94rem}
+.modal .close{position:absolute;top:.7rem;right:.9rem;background:transparent;border:none;font-size:1.4rem;color:#8b97aa;line-height:1}
+.modal input,.modal textarea{width:100%;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:.92rem;margin-bottom:.9rem;background:#fbfdff}
+.modal textarea{min-height:90px;resize:vertical}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem;padding:2.8rem 0 2.6rem}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr;gap:1.4rem}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-bar{flex-wrap:wrap}
+  .toggle{display:inline-block;margin-left:auto}
+  nav.main{flex-basis:100%;margin-left:0;display:none}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem;padding:.4rem 0 .6rem}
+  nav.main a{padding:.6rem .8rem}
+  .g3,.g2{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  section.block{padding:2.4rem 0}
+  .foot-grid{grid-template-columns:1fr;gap:1.4rem}
+  .hero-actions .btn{flex:1 1 auto;text-align:center}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .hero h1{font-size:1.5rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>5678uuu湿妹</div>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">站点概览</a></li>
+        <li><a href="#features">栏目解析</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#picks">精选专题</a></li>
+        <li><a href="#data">参数速查</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">资源入口 · 信息导航 · 使用解析</span>
+        <h1>5678uuu湿妹：快速了解这一资源入口的栏目结构与使用方式</h1>
+        <p class="lead">5678uuu湿妹是一类面向网络资源检索需求的信息入口。本页从栏目结构、页面构成、访问方式与常见疑问四个角度做系统梳理，帮助首次接触的用户在几分钟内建立清晰认识，减少试错成本。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#about">开始了解</a>
+          <a class="btn btn-ghost" href="#guide">查看使用指南</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="核心要点速览">
+        <h2>三个核心要点</h2>
+        <ul>
+          <li><span class="tick" aria-hidden="true">✓</span><span><b>结构清晰：</b>首页、分类、详情三类页面承担不同职责，检索路径短。</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span><b>更新节奏：</b>栏目内容按日整理，热门条目会在首屏优先呈现。</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span><b>使用门槛：</b>无需复杂安装，浏览器直接访问即可完成大部分操作。</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="block" id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>站点概览：5678uuu湿妹是什么类型的信息入口</h2>
+        <p>很多访问者在第一次听到这个名字时，会先关心它到底提供什么、怎么用。下面从内容属性、页面形态与适用人群三个层面展开说明。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="num" aria-hidden="true">01</span>
+          <h3>内容属性</h3>
+          <p>5678uuu湿妹以资源索引为核心，把分散在网络上的公开信息按主题、热度、更新时间进行归类整理，形成便于浏览的目录式入口，用户无需在多个站点之间反复跳转。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">02</span>
+          <h3>页面形态</h3>
+          <p>整体采用轻量页面结构，首页负责聚合，分类页负责筛选，详情页负责说明。三者的信息层级依次收窄，符合从"找方向"到"看具体"的浏览习惯。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">03</span>
+          <h3>适用人群</h3>
+          <p>适合希望快速定位某类信息、又不打算研究复杂检索语法的一般用户。对熟练用户而言，它更像一个省时的中转台，而不是终点站。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>栏目解析：5678uuu湿妹的四个功能分区</h2>
+        <p>把页面拆开看，会让理解变得更容易。5678uuu湿妹通常可以拆成聚合区、分类区、榜单区与说明区四块，每块承担不同的信息职责。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>聚合区：首屏信息密度最高</h3>
+          <p>首屏通常放置当日更新的条目摘要，配合图标与短标签，让用户在几秒内判断是否与自己的需求相关。聚合区不适合长时间停留，它的价值在于"快速分流"。</p>
+        </article>
+        <article class="card">
+          <h3>分类区：按主题收窄范围</h3>
+          <p>分类区把信息按主题、类型或更新频率分组。相比漫无目的浏览，先选分类再筛选，通常能节省一半以上的时间，这也是5678uuu湿妹的核心使用路径。</p>
+        </article>
+        <article class="card">
+          <h3>榜单区：热度给出参考顺序</h3>
+          <p>榜单一般依据访问量或更新时间排序。热度并不等于适合，但能提供一个起点；如果对主题不熟悉，从榜单前列开始了解通常比较稳妥。</p>
+        </article>
+        <article class="card">
+          <h3>说明区：规则与提示集中地</h3>
+          <p>说明区放使用提示、更新规则与免责声明。很多问题在这一区其实已有答案，遇到困惑时先读说明，往往比反复尝试更有效。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="guide">
+    <div class="wrap split">
+      <div class="figure">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1000&q=70" alt="使用笔记本浏览5678uuu湿妹页面时的工作台场景" loading="lazy" width="1000" height="750">
+      </div>
+      <div>
+        <h2>使用指南：三步完成一次有效检索</h2>
+        <p>与其一上来就逐个点开，不如先把步骤固定下来。对5678uuu湿妹这类入口型页面，遵循"定目标—选分类—看说明"的顺序，效率差异会很明显。</p>
+        <ul class="checklist">
+          <li>先明确目标：想看资讯、找工具，还是查规则，目标不同路径不同。</li>
+          <li>优先使用分类而非首屏逐条点击，能显著减少无效浏览。</li>
+          <li>遇到打不开或内容不符，先回到说明区确认是否有临时调整。</li>
+          <li>记录常用分类入口，下次访问可直接到达，省去重复寻找。</li>
+          <li>不要在来源不明的页面输入账号密码等敏感信息。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="picks">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>精选专题：5678uuu湿妹内容整理的常见方向</h2>
+        <p>下面按常见整理方向列出六个专题。点击标签可以筛选专题卡片，输入框支持按名称或简介实时过滤。</p>
+      </div>
+      <div class="tag-row" role="group" aria-label="专题筛选">
+        <button class="tag active" data-filter="all">全部</button>
+        <button class="tag" data-filter="nav">导航</button>
+        <button class="tag" data-filter="guide">指南</button>
+        <button class="tag" data-filter="topic">专题</button>
+      </div>
+      <div class="search-box">
+        <input id="topicSearch" type="search" placeholder="输入关键词筛选专题，如：导航、更新、说明" aria-label="筛选专题">
+      </div>
+      <p class="hint" id="searchHint">当前展示全部专题，共 6 个。</p>
+      <div class="grid g3" id="topicGrid">
+        <article class="tile" data-cat="nav" data-key="导航 入口 分类">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="5678uuu湿妹导航分类的抽象网络连接示意图" loading="lazy" width="800" height="500">
+          <div class="tile-body">
+            <h3>入口导航专题</h3>
+            <p>围绕"如何更快找到入口"整理常见路径与分类逻辑，适合刚开始使用5678uuu湿妹的访问者。</p>
+            <div class="tile-meta">
+              <button class="like-btn" aria-pressed="false" data-count="128">赞 128</button>
+              <button class="save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="tile" data-cat="guide" data-key="指南 规则 说明">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" alt="5678uuu湿妹使用指南对应的阅读与记录场景" loading="lazy" width="800" height="500">
+          <div class="tile-body">
+            <h3>规则说明专题</h3>
+            <p>把分散在各处的使用规则集中解读，帮助用户理解5678uuu湿妹的更新节奏与内容边界。</p>
+            <div class="tile-meta">
+              <button class="like-btn" aria-pressed="false" data-count="96">赞 96</button>
+              <button class="save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="tile" data-cat="topic" data-key="更新 节奏 时间">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=70" alt="5678uuu湿妹更新节奏专题对应的日程规划桌面" loading="lazy" width="800" height="500">
+          <div class="tile-body">
+            <h3>更新节奏专题</h3>
+            <p>分析更新时间的分布规律，说明如何选择访问时段以获得较新的内容呈现。</p>
+            <div class="tile-meta">
+              <button class="like-btn" aria-pressed="false" data-count="74">赞 74</button>
+              <button class="save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="tile" data-cat="nav" data-key="对比 差异 选择">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=70" alt="5678uuu湿妹入口对比专题对应的代码与设备画面" loading="lazy" width="800" height="500">
+          <div class="tile-body">
+            <h3>入口对比专题</h3>
+            <p>从加载速度、栏目完整度、说明清晰度三个指标对比同类入口的差异，给出选择建议。</p>
+            <div class="tile-meta">
+              <button class="like-btn" aria-pressed="false" data-count="61">赞 61</button>
+              <button class="save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="tile" data-cat="guide" data-key="安全 风险 提示">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=70" alt="5678uuu湿妹浏览安全提示专题对应的网络安全视觉图" loading="lazy" width="800" height="500">
+          <div class="tile-body">
+            <h3>浏览安全专题</h3>
+            <p>整理访问陌生人提供的信息入口时应注意的基本事项，包括信息保护与来源核实。</p>
+            <div class="tile-meta">
+              <button class="like-btn" aria-pressed="false" data-count="143">赞 143</button>
+              <button class="save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="tile" data-cat="topic" data-key="问答 疑问 排查">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="5678uuu湿妹疑难排查专题对应的团队讨论场景" loading="lazy" width="800" height="500">
+          <div class="tile-body">
+            <h3>疑难排查专题</h3>
+            <p>汇总访问失败、页面空白、跳转异常等常见现象的自查步骤，降低反复求助的成本。</p>
+            <div class="tile-meta">
+              <button class="like-btn" aria-pressed="false" data-count="88">赞 88</button>
+              <button class="save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="data">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>参数速查：5678uuu湿妹的访问参考数据</h2>
+        <p>下表汇总了页面结构相关的参考信息，便于在更换设备或网络环境时快速定位问题。数据为整理性描述，不构成承诺。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="hint" style="caption-side:top;text-align:left;padding:.8rem 1rem 0;">5678uuu湿妹页面参数参考</caption>
+          <thead>
+            <tr><th scope="col">项目</th><th scope="col">参考值</th><th scope="col">说明</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>页面类型</td><td>单页聚合 + 分类目录</td><td>首页以聚合为主，分类页收窄范围</td></tr>
+            <tr><td>推荐屏幕</td><td>360px 起自适应</td><td>移动端优先，宽度变化自动重排</td></tr>
+            <tr><td>加载内容</td><td>文字与图片混合</td><td>图片较多时建议使用 Wi-Fi 访问</td></tr>
+            <tr><td>更新时段</td><td>白天与晚间均有整理</td><td>具体以页面显示为准</td></tr>
+            <tr><td>检索方式</td><td>分类筛选 + 关键词</td><td>输入框支持按名称与简介过滤</td></tr>
+            <tr><td>兼容浏览器</td><td>主流现代浏览器</td><td>过旧版本可能出现排版错位</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="stats" style="margin-top:1.6rem">
+        <div class="stat"><b>6</b><span>整理专题方向</span></div>
+        <div class="stat"><b>4</b><span>功能分区</span></div>
+        <div class="stat"><b>3</b><span>典型浏览路径</span></div>
+        <div class="stat"><b>360px+</b><span>适配起始宽度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见疑问：关于5678uuu湿妹的高频问题</h2>
+        <p>以下问题按出现频率整理，点击标题即可展开查看说明。若仍有疑问，可参考本站其他章节。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>5678uuu湿妹主要内容是什么？</summary>
+          <p>它以资源索引和分类导航为主要内容形态，页面围绕"快速定位—确认信息—查看说明"设计，适合希望减少反复搜索的用户。</p>
+        </details>
+        <details>
+          <summary>访问页面显示空白或排版错乱怎么办？</summary>
+          <p>先更换浏览器或刷新页面；若仍异常，检查是否启用了拦截类插件，并确认网络环境可以正常加载图片资源。多数排版问题与旧版浏览器有关。</p>
+        </details>
+        <details>
+          <summary>页面上的信息一定准确吗？</summary>
+          <p>页面内容为整理性描述，可能会随整理节奏发生变化。涉及个人判断的信息，建议多方核对后再作决定。</p>
+        </details>
+        <details>
+          <summary>是否需要在手机上安装额外程序？</summary>
+          <p>不需要。页面按移动端优先设计，使用浏览器访问即可，宽度自适应在 360px 起的屏幕上均可正常阅读。</p>
+        </details>
+        <details>
+          <summary>遇到打不开的链接如何处理？</summary>
+          <p>可先返回分类页重新选择入口，或查看说明区是否有临时提示。若长期异常，通常与该入口的可用性有关，与设备关系不大。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>关于5678uuu湿妹</h3>
+        <p>本站为信息整理与使用说明页面，围绕5678uuu湿妹的栏目结构、访问方式与常见问题进行介绍，帮助访问者更高效地理解并使用这一资源入口。</p>
+        <p><button class="btn btn-ghost" id="copyLink" style="padding:.5rem 1.1rem;font-size:.85rem">复制本页链接</button></p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">站点概览</a></li>
+          <li><a href="#features">栏目解析</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>提示</h3>
+        <ul>
+          <li>内容为整理性说明</li>
+          <li>请注意来源核实</li>
+          <li>保护个人信息安全</li>
+          <li>页面更新于 2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 5678uuu湿妹 信息整理页面</span>
+      <span>仅作资讯说明用途，请遵守所在地区法律法规</span>
+    </div>
+  </div>
+</footer>
+
+<button id="top-btn" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">页面提示</h3>
+    <p id="modalText">5678uuu湿妹为信息整理页面，具体内容请以实际页面为准，访问时请注意来源核实与个人信息保护。</p>
+    <button class="btn btn-primary" id="modalOk" style="width:100%">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"5678uuu湿妹",
+      "url":"https://www.example.com/",
+      "description":"5678uuu湿妹资源入口的栏目结构、使用方式与常见疑问说明页面。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"5678uuu湿妹",
+      "url":"https://www.example.com/",
+      "description":"5678uuu湿妹信息整理与导航说明。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"5678uuu湿妹主要内容是什么？","acceptedAnswer":{"@type":"Answer","text":"以资源索引和分类导航为主要内容形态，页面围绕快速定位与说明设计。"}},
+        {"@type":"Question","name":"访问页面显示空白或排版错乱怎么办？","acceptedAnswer":{"@type":"Answer","text":"先更换浏览器或刷新页面，检查拦截类插件与网络环境，多数问题与旧版浏览器有关。"}},
+        {"@type":"Question","name":"是否需要在手机上安装额外程序？","acceptedAnswer":{"@type":"Answer","text":"不需要，页面按移动端优先设计，使用浏览器访问即可。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl=document.getElementById('toast'),toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},1900);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle'),nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'收起':'菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='菜单';
+    }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var base=parseInt(btn.dataset.count,10);
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent='赞 '+base;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent='已赞 '+(base+1);
+        toast('已记录你的点赞');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',pressed?'false':'true');
+      btn.textContent=pressed?'收藏':'已收藏';
+      toast(pressed?'已取消收藏':'已加入收藏');
+    });
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var tags=document.querySelectorAll('.tag');
+  var tiles=document.querySelectorAll('#topicGrid .tile');
+  var searchInput=document.getElementById('topicSearch');
+  var hint=document.getElementById('searchHint');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    tiles.forEach(function(tile){
+      var catOk=activeFilter==='all'||tile.dataset.cat===activeFilter;
+      var key=(tile.dataset.key||'')+' '+tile.textContent.toLowerCase();
+      var qOk=!q||key.indexOf(q)>-1;
+      var show=catOk&&qOk;
+      tile.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    if(shown===0){
+      hint.innerHTML='没有匹配的专题，试试其他关键词或切换分类。';
+    }else{
+      hint.innerHTML='当前展示 <b>'+shown+'</b> 个专题'+(q?'（关键词：'+q+'）':'')+'。';
+    }
+  }
+  tags.forEach(function(t){
+    t.addEventListener('click',function(){
+      tags.forEach(function(x){x.classList.remove('active');});
+      t.classList.add('active');
+      activeFilter=t.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');toast('链接已复制');}catch(e){toast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制');},fallback);
+    }else{fallback();}
+  });
+
+  /* 回到顶部 */
+  var topBtn=document.getElementById('top-btn');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){topBtn.classList.add('show');}else{topBtn.classList.remove('show');}
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 提示弹窗 */
+  var modal=document.getElementById('infoModal');
+  function openModal(title,text){
+    document.getElementById('modalTitle').textContent=title;
+    document.getElementById('modalText').textContent=text;
+    modal.classList.add('open');
+    document.getElementById('modalOk').focus();
+  }
+  function closeModal(){modal.classList.remove('open');}
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  document.getElementById('modalOk').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  /* 首次访问延迟提示一次 */
+  var shown=false;
+  window.addEventListener('scroll',function(){
+    if(!shown&&window.scrollY>900){
+      shown=true;
+      openModal('浏览提示','5678uuu湿妹为信息整理页面，具体内容请以实际页面为准。访问不熟悉的入口时，请留意来源核实与个人信息保护，不要在不明页面输入账号密码。');
+    }
+  },{passive:true});
+
+  /* 详情统计口径说明 */
+  document.querySelectorAll('.tile-body h3').forEach(function(h){
+    h.style.cursor='pointer';
+    h.addEventListener('click',function(){
+      openModal(h.textContent,'该专题围绕' + h.textContent + '方向进行整理，内容包括常见路径、使用注意事项与自查方法。你可以通过上方标签与搜索框快速定位到同类专题。');
+    });
+  });
+})();
+</script>
+</body>
+  </html>
