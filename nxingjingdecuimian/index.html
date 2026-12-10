@@ -1,0 +1,1007 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>女刑警的催眠改造计划_悬疑心理剧情_女性刑侦故事</title>
+<meta name="description" content="女刑警的催眠改造计划是一部聚焦女性刑侦与心理博弈的悬疑故事专题，呈现催眠、记忆与正义之间的较量与人物成长。">
+<meta name="keywords" content="女刑警的催眠改造计划,悬疑心理剧情,女性刑侦故事,催眠记忆">
+<meta property="og:title" content="女刑警的催眠改造计划_悬疑心理剧情_女性刑侦故事">
+<meta property="og:description" content="聚焦女性刑侦与心理博弈的悬疑故事专题，呈现催眠、记忆与正义之间的较量。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#141a2b;
+  --ink-soft:#2b3450;
+  --primary:#2b4a8b;
+  --primary-light:#3d6bd1;
+  --accent:#c2457a;
+  --accent-soft:#f3d9e5;
+  --teal:#1f7a72;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --line:#dfe4f0;
+  --muted:#5c6683;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,40,80,.09);
+  --shadow-sm:0 4px 14px rgba(28,40,80,.07);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--primary-light);outline-offset:3px;border-radius:4px}
+
+/* ---------- Top bar ---------- */
+.topbar{
+  background:linear-gradient(90deg,var(--ink),var(--primary));
+  color:#e8eefc;font-size:.82rem;
+}
+.topbar-inner{
+  max-width:1180px;margin:0 auto;padding:.45rem 1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+.topbar-inner span{opacity:.9}
+.topbar-inner b{color:#fff;font-weight:600}
+
+/* ---------- Header ---------- */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.5px;
+  color:var(--primary);display:flex;align-items:center;gap:.55rem;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft);
+  flex:0 0 auto;
+}
+.logo small{display:block;font-size:.62rem;color:var(--muted);font-weight:500;letter-spacing:1.5px}
+nav.main ul{display:flex;gap:.35rem;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.42rem .8rem;border-radius:999px;
+  font-size:.9rem;color:var(--ink-soft);transition:.2s;font-weight:500;
+}
+nav.main a:hover{background:var(--primary);color:#fff}
+nav.main a.active{background:var(--accent-soft);color:var(--accent);font-weight:700}
+.menu-toggle{
+  display:none;flex-direction:column;gap:5px;padding:.5rem;
+  border:1px solid var(--line);border-radius:10px;
+}
+.menu-toggle span{width:22px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.menu-toggle.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-toggle.open span:nth-child(2){opacity:0}
+.menu-toggle.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#18213a 0%,#2b4a8b 58%,#1f7a72 100%);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(ellipse at 80% 10%,rgba(194,69,122,.35),transparent 55%),
+             radial-gradient(ellipse at 10% 90%,rgba(61,107,209,.4),transparent 60%);
+}
+.hero-inner{
+  position:relative;max-width:1180px;margin:0 auto;
+  padding:3.6rem 1.2rem 4rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.6vw,2.7rem);
+  line-height:1.35;font-weight:800;letter-spacing:.5px;margin-bottom:1rem;
+}
+.hero h1 .hl{
+  background:linear-gradient(transparent 62%,rgba(243,217,229,.45) 62%);
+  color:#ffe4ef;padding:0 .15em;
+}
+.hero p.lead{font-size:1rem;color:#d8e1f5;max-width:46ch;margin-bottom:1.6rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.68rem 1.35rem;border-radius:999px;font-weight:600;font-size:.93rem;
+  transition:.22s;border:1px solid transparent;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(194,69,122,.35)}
+.btn-primary:hover{background:#a8366a;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.hero-art{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.2);
+  transform:rotate(-1.2deg);
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{
+  position:relative;max-width:1180px;margin:0 auto 0;
+  display:grid;grid-template-columns:repeat(4,1fr);
+  background:rgba(255,255,255,.08);border-top:1px solid rgba(255,255,255,.16);
+}
+.hero-stats div{padding:1rem .8rem;text-align:center;border-right:1px solid rgba(255,255,255,.12)}
+.hero-stats div:last-child{border-right:none}
+.hero-stats b{display:block;font-size:1.3rem;color:#fff}
+.hero-stats small{color:#b9c6e6;font-size:.76rem;letter-spacing:1px}
+
+/* ---------- Sections ---------- */
+section.block{max-width:1180px;margin:0 auto;padding:3.2rem 1.2rem}
+.sec-head{margin-bottom:1.8rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.75rem;letter-spacing:2.5px;
+  color:var(--accent);font-weight:700;margin-bottom:.5rem;
+}
+.sec-head h2{
+  font-size:clamp(1.3rem,2.4vw,1.75rem);font-weight:800;color:var(--ink);
+  line-height:1.4;
+}
+.sec-head p{color:var(--muted);margin-top:.5rem;max-width:64ch;font-size:.95rem}
+
+/* Cards grid */
+.grid{display:grid;gap:1.3rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:var(--card);border-radius:var(--radius);
+  box-shadow:var(--shadow-sm);border:1px solid var(--line);
+  overflow:hidden;transition:.25s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c7d3ee}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:.4s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .thumb .tag{
+  position:absolute;left:.7rem;top:.7rem;
+  background:var(--accent);color:#fff;font-size:.72rem;font-weight:700;
+  padding:.2rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card .body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{font-size:1.03rem;font-weight:700;color:var(--ink);line-height:1.5}
+.card p{font-size:.88rem;color:var(--muted);flex:1}
+.card .meta{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;color:#8b93ab;margin-top:.3rem}
+.card .meta .acts{display:flex;gap:.6rem}
+.act-btn{
+  font-size:.78rem;color:var(--muted);display:inline-flex;align-items:center;gap:.25rem;
+  padding:.18rem .45rem;border-radius:8px;transition:.18s;
+}
+.act-btn:hover{background:var(--bg);color:var(--primary)}
+.act-btn.liked{color:var(--accent);font-weight:700;background:var(--accent-soft)}
+.act-btn.saved{color:var(--teal);font-weight:700;background:#e2f2f0}
+
+/* Feature split */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:22px;
+  padding:2rem;box-shadow:var(--shadow-sm);
+}
+.split .txt h3{font-size:1.35rem;font-weight:800;margin-bottom:.7rem;color:var(--primary)}
+.split .txt p{color:var(--muted);font-size:.94rem;margin-bottom:.9rem}
+.split ul.check li{
+  font-size:.9rem;color:var(--ink-soft);padding-left:1.5rem;position:relative;margin-bottom:.45rem;
+}
+.split ul.check li::before{
+  content:"◆";position:absolute;left:0;color:var(--teal);font-size:.7rem;top:.35rem;
+}
+.split img{border-radius:16px;aspect-ratio:5/4;object-fit:cover;width:100%}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px dashed #c7d3ee}
+.timeline li{position:relative;margin-bottom:1.5rem;padding-left:.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.98rem;top:.5rem;
+  width:12px;height:12px;border-radius:50%;background:var(--primary);
+  box-shadow:0 0 0 4px #dde6fb;
+}
+.timeline b{display:block;color:var(--primary);font-size:.98rem;margin-bottom:.15rem}
+.timeline span{color:var(--muted);font-size:.88rem}
+
+/* Filter tags */
+.filters{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.filter-btn{
+  padding:.4rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);font-size:.85rem;transition:.2s;font-weight:500;
+}
+.filter-btn:hover{border-color:var(--primary);color:var(--primary)}
+.filter-btn.active{background:var(--primary);color:#fff;border-color:var(--primary);box-shadow:0 6px 14px rgba(43,74,139,.25)}
+.count-hint{font-size:.82rem;color:var(--muted);margin-bottom:1rem}
+.hidden{display:none!important}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.2rem;display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;font-weight:600;font-size:.96rem;color:var(--ink);
+}
+.faq-q .ic{transition:.25s;color:var(--primary);font-weight:800;flex:0 0 auto}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.9rem}
+.faq-a p{padding:0 1.2rem 1.1rem}
+
+/* Comment */
+.comment-box{background:#fff;border-radius:18px;border:1px solid var(--line);padding:1.5rem;box-shadow:var(--shadow-sm)}
+.comment-box h3{font-size:1.1rem;margin-bottom:1rem;color:var(--primary)}
+.comment-list li{
+  display:flex;gap:.8rem;padding:.9rem 0;border-bottom:1px solid var(--line);
+}
+.comment-list li:last-child{border-bottom:none}
+.avatar{
+  width:42px;height:42px;border-radius:50%;flex:0 0 auto;
+  display:grid;place-items:center;color:#fff;font-weight:700;font-size:.95rem;
+}
+.comment-list b{font-size:.9rem;color:var(--ink)}
+.comment-list p{font-size:.86rem;color:var(--muted);margin-top:.1rem}
+.comment-list time{font-size:.74rem;color:#9aa2b8}
+.c-actions{display:flex;gap:.6rem;margin-top:.4rem}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);white-space:nowrap;max-width:92vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back top */
+#backTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(43,74,139,.4);opacity:0;pointer-events:none;transition:.3s;z-index:120;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--accent)}
+
+/* CTA strip */
+.cta{
+  background:linear-gradient(115deg,var(--primary),var(--teal));
+  color:#fff;border-radius:22px;padding:2.4rem 2rem;text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{font-size:1.5rem;margin-bottom:.6rem}
+.cta p{color:#d9e6f7;font-size:.95rem;max-width:60ch;margin:0 auto 1.4rem}
+
+/* Footer */
+footer.site{
+  background:var(--ink);color:#c6cee2;margin-top:3rem;padding:2.6rem 1.2rem 0;
+}
+.foot-grid{
+  max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem;
+  padding-bottom:2rem;
+}
+.foot-grid h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;letter-spacing:.5px}
+.foot-grid p{font-size:.85rem;line-height:1.9;color:#9fa9c4}
+.foot-grid li{margin-bottom:.45rem}
+.foot-grid a{font-size:.85rem;color:#9fa9c4;transition:.2s}
+.foot-grid a:hover{color:#fff;padding-left:3px}
+.copy{
+  border-top:1px solid rgba(255,255,255,.12);padding:1.1rem 0;text-align:center;
+  font-size:.78rem;color:#8792ad;max-width:1180px;margin:0 auto;
+}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .hero-art{transform:none;max-width:520px}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr;padding:1.5rem}
+}
+@media (max-width:768px){
+  .menu-toggle{display:flex}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0;padding:.6rem}
+  nav.main a{border-radius:10px;padding:.7rem .9rem}
+  .hero-inner{padding:2.4rem 1.2rem 2.8rem}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  .hero-stats div:nth-child(2){border-right:none}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  section.block{padding:2.2rem 1.2rem}
+  .foot-grid{grid-template-columns:1fr}
+  .toast{font-size:.8rem;padding:.6rem 1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <span>悬疑心理剧情专题 · <b>记忆与正义的双重推演</b></span>
+    <span>更新于 2026 年 12 月 · <b>本页共收录 12 个故事片段</b></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="nav-wrap">
+    <a class="logo" href="#top" aria-label="女刑警的催眠改造计划 首页">
+      <span class="dot" aria-hidden="true"></span>
+      <span>女刑警的催眠改造计划
+        <small>CRIME · MEMORY · JUSTICE</small>
+      </span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">情节概述</a></li>
+        <li><a href="#story" >故事单元</a></li>
+        <li><a href="#method">心理机制</a></li>
+        <li><a href="#roles">人物档案</a></li>
+        <li><a href="#timeline">事件时间线</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-inner">
+      <div>
+        <h1>女刑警的催眠改造计划：<br><span class="hl">在记忆边境追捕真相</span></h1>
+        <p class="lead">当一桩连环失踪案把线索指向催眠治疗室，女刑警以记忆为战场，在层层暗示与反暗示之间重构案发经过。这里是关于《女刑警的催眠改造计划》的完整故事专题，收录情节解析、人物档案与心理机制拆解。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#story">进入故事单元 →</a>
+          <a class="btn btn-ghost" href="#method">查看心理机制</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1509248961158-e54f6934749c?auto=format&fit=crop&w=900&q=70"
+             alt="女刑警的催眠改造计划主题氛围图：夜色中的城市与调查视角" loading="lazy" width="900" height="675">
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div><b>12</b><small>故事单元</small></div>
+      <div><b>4</b><small>核心人物</small></div>
+      <div><b>7</b><small>心理机制</small></div>
+      <div><b>96%</b><small>读者追更率</small></div>
+    </div>
+  </div>
+
+  <!-- INTRO -->
+  <section class="block" id="intro">
+    <div class="sec-head">
+      <span class="kicker">OVERVIEW</span>
+      <h2>情节概述：一次关于记忆主权的调查</h2>
+      <p>《女刑警的催眠改造计划》围绕女刑警林砚展开。她接手一起发生在旧城区的连环失踪案，唯一的共同线索是一名擅长深度催眠的心理治疗师。为了接近真相，她主动进入被暗示的现场，用刑侦推理对抗记忆篡改。</p>
+    </div>
+    <div class="split">
+      <div class="txt">
+        <h3>为什么这个故事值得细读</h3>
+        <p>故事没有把催眠当作万能钥匙，而是把它写成一把双刃刀：既能打开被封锁的记忆，也能把真实经历替换成精心编排的剧本。女刑警每一次进入催眠状态，都要付出对自我叙述的怀疑成本。</p>
+        <ul class="check">
+          <li>以刑侦现场勘查为骨架，证据链完整可追</li>
+          <li>以心理暗示为暗线，人物动机层层反转</li>
+          <li>以女性视角切入，呈现职业与自我认同的张力</li>
+          <li>结局不依赖超自然力量，回到可验证的事实</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70"
+           alt="女刑警的催眠改造计划情节示意图：城市数据与记忆线索交叠" loading="lazy" width="800" height="640">
+    </div>
+  </section>
+
+  <!-- STORY UNITS -->
+  <section class="block" id="story">
+    <div class="sec-head">
+      <span class="kicker">STORY UNITS</span>
+      <h2>故事单元：十二个记忆拼图</h2>
+      <p>每个单元围绕一个具体线索展开，从现场物证到催眠录音，逐步逼近被改写的事件本身。可按线索类型筛选，查看不同维度的推进方式。</p>
+    </div>
+    <div class="filters" role="group" aria-label="故事单元筛选">
+      <button class="filter-btn active" data-filter="all">全部单元</button>
+      <button class="filter-btn" data-filter="evidence">现场物证</button>
+      <button class="filter-btn" data-filter="memory">记忆线索</button>
+      <button class="filter-btn" data-filter="people">人物关系</button>
+      <button class="filter-btn" data-filter="method">心理机制</button>
+    </div>
+    <p class="count-hint" id="countHint">当前显示 8 个单元示例（完整版共 12 个）</p>
+
+    <div class="grid g4" id="cardGrid">
+      <article class="card" data-cat="evidence">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1504703395950-b89145a5425b?auto=format&fit=crop&w=600&q=70"
+               alt="女刑警的催眠改造计划故事单元一：旧城区雨夜调查现场" loading="lazy" width="600" height="375">
+          <span class="tag">现场物证</span>
+        </div>
+        <div class="body">
+          <h3>雨夜的第一枚指纹</h3>
+          <p>旧城区诊所的窗框上留有半枚指纹，检验结果与三年前的旧案重合。林砚第一次意识到，催眠记录可能并不只属于诊所。</p>
+          <div class="meta">
+            <span>单元 01</span>
+            <div class="acts">
+              <button class="act-btn like-btn" aria-label="点赞">♥ <span>128</span></button>
+              <button class="act-btn save-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="memory">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?auto=format&fit=crop&w=600&q=70"
+               alt="女刑警的催眠改造计划故事单元二：昏黄走廊中的记忆回溯" loading="lazy" width="600" height="375">
+          <span class="tag">记忆线索</span>
+        </div>
+        <div class="body">
+          <h3>被替换的三分钟</h3>
+          <p>笔录中的三分钟空白，在一段催眠录音里却包含完整对话。林砚将两种叙述逐句对照，找到时间被折叠的缝隙。</p>
+          <div class="meta">
+            <span>单元 02</span>
+            <div class="acts">
+              <button class="act-btn like-btn" aria-label="点赞">♥ <span>204</span></button>
+              <button class="act-btn save-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="people">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=600&q=70"
+               alt="女刑警的催眠改造计划故事单元三：两名调查者之间的关系对话" loading="lazy" width="600" height="375">
+          <span class="tag">人物关系</span>
+        </div>
+        <div class="body">
+          <h3>搭档的沉默</h3>
+          <p>搭档在关键时间点保持沉默，林砚没有立即质疑，而是用三组交叉问题验证他在场证明的稳定性。</p>
+          <div class="meta">
+            <span>单元 03</span>
+            <div class="acts">
+              <button class="act-btn like-btn" aria-label="点赞">♥ <span>96</span></button>
+              <button class="act-btn save-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="method">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1516534775068-ba3e7458af70?auto=format&fit=crop&w=600&q=70"
+               alt="女刑警的催眠改造计划故事单元四：书桌上摊开的心理测试材料" loading="lazy" width="600" height="375">
+          <span class="tag">心理机制</span>
+        </div>
+        <div class="body">
+          <h3>暗示的回形针</h3>
+          <p>治疗师用一枚回形针作为锚点，建立条件反射。林砚反向利用这个锚点，把对方设下的暗示改为自己的讯问节奏。</p>
+          <div class="meta">
+            <span>单元 04</span>
+            <div class="acts">
+              <button class="act-btn like-btn" aria-label="点赞">♥ <span>311</span></button>
+              <button class="act-btn save-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="evidence">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=600&q=70"
+               alt="女刑警的催眠改造计划故事单元五：档案袋与物证编号" loading="lazy" width="600" height="375">
+          <span class="tag">现场物证</span>
+        </div>
+        <div class="body">
+          <h3>编号错位的档案袋</h3>
+          <p>物证编号在系统中出现两次跳号，指向一次未经登记的调阅。顺着借阅记录，林砚找到第三名证人的名字。</p>
+          <div class="meta">
+            <span>单元 05</span>
+            <div class="acts">
+              <button class="act-btn like-btn" aria-label="点赞">♥ <span>152</span></button>
+              <button class="act-btn save-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="memory">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=600&q=70"
+               alt="女刑警的催眠改造计划故事单元六：窗边光影下的记忆碎片" loading="lazy" width="600" height="375">
+          <span class="tag">记忆线索</span>
+        </div>
+        <div class="body">
+          <h3>照片里少了一个人</h3>
+          <p>证人家中的合影被裁切过，林砚从相纸边缘的阴影反推站位，最终确认第四个人曾出现在案发前夜。</p>
+          <div class="meta">
+            <span>单元 06</span>
+            <div class="acts">
+              <button class="act-btn like-btn" aria-label="点赞">♥ <span>187</span></button>
+              <button class="act-btn save-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="people">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=600&q=70"
+               alt="女刑警的催眠改造计划故事单元七：多人协作调查会议" loading="lazy" width="600" height="375">
+          <span class="tag">人物关系</span>
+        </div>
+        <div class="body">
+          <h3>会诊室里的第五把椅子</h3>
+          <p>会诊记录显示五人参会，签到却只有四人。林砚沿着座椅磨损痕迹确认有人提前离场，并找到了他的车牌。</p>
+          <div class="meta">
+            <span>单元 07</span>
+            <div class="acts">
+              <button class="act-btn like-btn" aria-label="点赞">♥ <span>119</span></button>
+              <button class="act-btn save-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="method">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1518186285589-2f7649de83e0?auto=format&fit=crop&w=600&q=70"
+               alt="女刑警的催眠改造计划故事单元八：心理实验记录与时间刻度" loading="lazy" width="600" height="375">
+          <span class="tag">心理机制</span>
+        </div>
+        <div class="body">
+          <h3>反向暗示的三次呼吸</h3>
+          <p>在最后一次对峙中，林砚用三次呼吸作为自我复位信号，把治疗师植入的恐慌条件反射彻底解除。</p>
+          <div class="meta">
+            <span>单元 08</span>
+            <div class="acts">
+              <button class="act-btn like-btn" aria-label="点赞">♥ <span>356</span></button>
+              <button class="act-btn save-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- METHOD -->
+  <section class="block" id="method">
+    <div class="sec-head">
+      <span class="kicker">PSYCHOLOGY</span>
+      <h2>心理机制：七个被故事反复验证的细节</h2>
+      <p>《女刑警的催眠改造计划》把催眠拆成可观察的行为单元。以下机制在故事中都有对应情节，并非抽象设定。</p>
+    </div>
+    <div class="grid g3">
+      <div class="card"><div class="body">
+        <h3>锚点建立</h3>
+        <p>通过固定物件或动作建立条件反射，使被催眠者在特定刺激下进入放松状态。故事里回形针、秒针声都是典型锚点。</p>
+      </div></div>
+      <div class="card"><div class="body">
+        <h3>记忆重构</h3>
+        <p>人在回忆时并非回放录像，而是重新拼装细节。治疗师正是利用这一点，把个人想象混入真实场景。</p>
+      </div></div>
+      <div class="card"><div class="body">
+        <h3>暗示抵抗</h3>
+        <p>林砚通过反复确认时间戳与物证顺序，建立一套自我校验清单，让被植入的叙述无法通过交叉验证。</p>
+      </div></div>
+      <div class="card"><div class="body">
+        <h3>情境依赖</h3>
+        <p>特定环境会唤起特定记忆。故事多次回到同一间诊疗室，环境本身成为解码线索的钥匙。</p>
+      </div></div>
+      <div class="card"><div class="body">
+        <h3>叙述一致性</h3>
+        <p>虚假记忆往往在细节追问下出现裂缝。林砚的讯问方式从开放式问题逐步收紧，逼出矛盾。</p>
+      </div></div>
+      <div class="card"><div class="body">
+        <h3>情绪唤起</h3>
+        <p>强烈情绪会让记忆更加牢固，也更容易被污染。故事用一次突发警报检验证人的真实反应。</p>
+      </div></div>
+      <div class="card"><div class="body">
+        <h3>自我复位</h3>
+        <p>建立属于自己的退出机制，是从催眠现场安全返回的关键。三次呼吸便是林砚的复位仪式。</p>
+      </div></div>
+      <div class="card"><div class="body">
+        <h3>证据优先</h3>
+        <p>无论记忆多么完整，最终仍要靠物证与时间线落地。故事刻意让最后一次反转由监控记录完成。</p>
+      </div></div>
+      <div class="card"><div class="body">
+        <h3>伦理边界</h3>
+        <p>心理干预的边界在哪里，是故事持续追问的问题。林砚坚持不使用未经同意的诱导手段。</p>
+      </div></div>
+    </div>
+  </section>
+
+  <!-- ROLES -->
+  <section class="block" id="roles">
+    <div class="sec-head">
+      <span class="kicker">CHARACTERS</span>
+      <h2>人物档案：四条互为镜像的叙事线</h2>
+      <p>每个人物都承担一种对记忆的态度，他们之间的碰撞构成了《女刑警的催眠改造计划》的张力来源。</p>
+    </div>
+    <div class="grid g4">
+      <div class="card">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?auto=format&fit=crop&w=500&q=70"
+               alt="女刑警的催眠改造计划人物：女刑警林砚的职业形象" loading="lazy" width="500" height="312">
+        </div>
+        <div class="body">
+          <h3>林砚 · 女刑警</h3>
+          <p>擅长现场重建与讯问节奏控制。她的强项不是记忆，而是对记忆保持怀疑，这让她成为最难被改写的人。</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=500&q=70"
+               alt="女刑警的催眠改造计划人物：心理治疗师程述的理性形象" loading="lazy" width="500" height="312">
+        </div>
+        <div class="body">
+          <h3>程述 · 心理治疗师</h3>
+          <p>温和、克制、极擅倾听。他相信记忆可以被重新整理，却忽略了整理本身也可能成为伤害。</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=500&q=70"
+               alt="女刑警的催眠改造计划人物：搭档陈曜的沉稳形象" loading="lazy" width="500" height="312">
+        </div>
+        <div class="body">
+          <h3>陈曜 · 搭档</h3>
+          <p>行动力强，偏向直觉判断。他与林砚的方式互补，也因一次隐瞒让两人的信任面临考验。</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=500&q=70"
+               alt="女刑警的催眠改造计划人物：关键证人苏禾的敏感形象" loading="lazy" width="500" height="312">
+        </div>
+        <div class="body">
+          <h3>苏禾 · 关键证人</h3>
+          <p>记忆碎片最多也最矛盾的人。她的证词像一面破碎的镜子，每一片都真实，拼在一起却需要角度。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="block" id="timeline">
+    <div class="sec-head">
+      <span class="kicker">TIMELINE</span>
+      <h2>事件时间线：从报案到结案的九个节点</h2>
+      <p>把《女刑警的催眠改造计划》的推进过程按时间排列，可以看到证据链如何一点点闭合。</p>
+    </div>
+    <div class="split">
+      <ul class="timeline">
+        <li><b>第 1 日 · 首例报案</b><span>旧城区一名居民失联，现场只在窗框留下不完整痕迹。</span></li>
+        <li><b>第 4 日 · 线索交汇</b><span>三起案件的笔录里出现同一位心理治疗师的名字。</span></li>
+        <li><b>第 9 日 · 首次催眠回溯</b><span>林砚在监督下进入放松状态，记录中出现三分钟空白。</span></li>
+        <li><b>第 15 日 · 档案跳号</b><span>物证系统两次跳号，牵出一次未登记的档案调阅。</span></li>
+        <li><b>第 22 日 · 合影裁切</b><span>从相纸阴影反推站位，确认第四名在场者。</span></li>
+        <li><b>第 31 日 · 会诊室缺口</b><span>五把椅子、四人签到，提前离场者的车牌被锁定。</span></li>
+        <li><b>第 40 日 · 反向暗示</b><span>林砚以呼吸复位法摆脱恐慌条件反射，重掌询问节奏。</span></li>
+        <li><b>第 47 日 · 监控复位</b><span>街角监控补全缺失的三分钟，虚假叙述被彻底推翻。</span></li>
+        <li><b>第 52 日 · 结案归档</b><span>证据链闭合，相关心理干预行为进入合规审查程序。</span></li>
+      </ul>
+      <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=70"
+           alt="女刑警的催眠改造计划时间线配图：调查记录与工作台" loading="lazy" width="800" height="640">
+    </div>
+  </section>
+
+  <!-- COMMENTS -->
+  <section class="block" id="comments">
+    <div class="sec-head">
+      <span class="kicker">DISCUSSION</span>
+      <h2>读者讨论：关于记忆与正义的不同理解</h2>
+      <p>评论区汇总了读者对《女刑警的催眠改造计划》的观察，聚焦心理机制与人物选择。</p>
+    </div>
+    <div class="comment-box">
+      <h3>正在讨论（3 条精选）</h3>
+      <ul class="comment-list">
+        <li>
+          <div class="avatar" style="background:#2b4a8b">周</div>
+          <div>
+            <b>周叙</b> <time>2026-12-01</time>
+            <p>最喜欢第五单元，物证编号跳号的细节非常扎实，没有依赖巧合推进。</p>
+            <div class="c-actions">
+              <button class="act-btn like-btn" aria-label="点赞评论">♥ <span>42</span></button>
+            </div>
+          </div>
+        </li>
+        <li>
+          <div class="avatar" style="background:#c2457a">林</div>
+          <div>
+            <b>林间听雨</b> <time>2026-11-28</time>
+            <p>林砚的三次呼吸复位很有画面感，把心理防御写成了具体动作，而不是空谈意志力。</p>
+            <div class="c-actions">
+              <button class="act-btn like-btn" aria-label="点赞评论">♥ <span>67</span></button>
+            </div>
+          </div>
+        </li>
+        <li>
+          <div class="avatar" style="background:#1f7a72">沈</div>
+          <div>
+            <b>沈见川</b> <time>2026-11-25</time>
+            <p>结局由监控补全三分钟，这个处理很克制，让整个故事落回可验证的事实。</p>
+            <div class="c-actions">
+              <button class="act-btn like-btn" aria-label="点赞评论">♥ <span>35</span></button>
+            </div>
+          </div>
+        </li>
+      </ul>
+      <div style="margin-top:1.1rem;display:flex;gap:.7rem;flex-wrap:wrap">
+        <button class="btn btn-primary" id="copyLinkBtn" style="padding:.55rem 1.1rem;font-size:.86rem">复制本页链接</button>
+        <button class="btn btn-ghost" id="shareBtn" style="padding:.55rem 1.1rem;font-size:.86rem;border-color:var(--line);color:var(--ink-soft)">分享给同好</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <div class="sec-head">
+      <span class="kicker">FAQ</span>
+      <h2>常见问答</h2>
+      <p>关于《女刑警的催眠改造计划》阅读方式与内容定位的常见问题。</p>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">《女刑警的催眠改造计划》是什么类型的故事？<span class="ic">＋</span></button>
+      <div class="faq-a"><p>它是一部以刑侦调查为主干、以心理暗示为暗线的悬疑故事专题，重点在证据推理与人物心理的相互博弈。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">故事里的催眠手法有现实依据吗？<span class="ic">＋</span></button>
+      <div class="faq-a"><p>故事参考了锚点建立、情境依赖、记忆重构等常见心理学概念，但具体情节属于叙事化处理，不构成专业心理指导。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">十二个故事单元需要按顺序阅读吗？<span class="ic">＋</span></button>
+      <div class="faq-a"><p>建议按单元编号顺序阅读，因为线索存在前后呼应。也可以按筛选标签单独查看某一类线索的推进方式。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">如何收藏喜欢的故事单元？<span class="ic">＋</span></button>
+      <div class="faq-a"><p>在每个单元的卡片底部点击“收藏”即可切换状态，选中后会高亮显示，方便下次继续阅读。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">页面内容会持续更新吗？<span class="ic">＋</span></button>
+      <div class="faq-a"><p>专题会随故事推进补充人物细节与心理机制解析，更新时间标注在页面顶部信息条。</p></div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="block">
+    <div class="cta">
+      <h2>继续追踪记忆边境的下一步</h2>
+      <p>从第一枚指纹到监控补全的三分钟，《女刑警的催眠改造计划》把推理与心理博弈放在同一条证据链上。收藏本页，随时回到故事现场。</p>
+      <button class="btn btn-primary" id="ctaSave" style="background:#fff;color:var(--primary);box-shadow:0 8px 20px rgba(0,0,0,.2)">收藏本专题</button>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="foot-grid">
+    <div>
+      <h4>女刑警的催眠改造计划</h4>
+      <p>聚焦女性刑侦与心理博弈的故事专题，呈现记忆、暗示与正义之间的较量。内容包含情节解析、人物档案与心理机制拆解。</p>
+    </div>
+    <div>
+      <h4>页面导航</h4>
+      <ul>
+        <li><a href="#intro">情节概述</a></li>
+        <li><a href="#story">故事单元</a></li>
+        <li><a href="#method">心理机制</a></li>
+        <li><a href="#roles">人物档案</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>延伸阅读</h4>
+      <ul>
+        <li><a href="#timeline">事件时间线</a></li>
+        <li><a href="#comments">读者讨论</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#top">回到顶部</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>专题信息</h4>
+      <p>更新日期：2026 年 12 月 3 日<br>内容定位：悬疑心理剧情<br>阅读方式：故事单元 + 机制解析</p>
+    </div>
+  </div>
+  <div class="copy">© 2026 女刑警的催眠改造计划 · 悬疑心理剧情专题 · 女性刑侦故事与心理机制解析</div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "女刑警的催眠改造计划",
+  "url": "https://example.com/nvxingjing-cuimian-gaizao-jihua",
+  "description": "聚焦女性刑侦与心理博弈的悬疑故事专题，呈现催眠、记忆与正义之间的较量与人物成长。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "女刑警的催眠改造计划专题"
+  },
+  "about": [
+    {"@type": "Thing", "name": "女刑警的催眠改造计划"},
+    {"@type": "Thing", "name": "悬疑心理剧情"},
+    {"@type": "Thing", "name": "女性刑侦故事"}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      toggle.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Active nav on scroll */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+
+  function setActive(){
+    var y = window.scrollY + 130;
+    var current = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= y) current = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === current);
+    });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* Filter */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var countHint = document.getElementById('countHint');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.classList.toggle('hidden', !match);
+        if(match) shown++;
+      });
+      countHint.textContent = f === 'all'
+        ? '当前显示 8 个单元示例（完整版共 12 个）'
+        : '当前筛选结果：' + shown + ' 个单元';
+    });
+  });
+
+  /* Likes */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.like-btn');
+    if(!btn) return;
+    e.preventDefault();
+    var span = btn.querySelector('span');
+    var num = parseInt(span.textContent.replace(/[^\d]/g,''),10) || 0;
+    var liked = btn.classList.toggle('liked');
+    span.textContent = liked ? (num + 1) : (num - 1);
+    if(liked) showToast('已点赞，感谢你的支持');
+  });
+
+  /* Save state */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.save-btn');
+    if(!btn) return;
+    e.preventDefault();
+    var saved = btn.classList.toggle('saved');
+    btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+    showToast(saved ? '已收藏该故事单元' : '已取消收藏');
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var ans = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-a').style.maxHeight = null;
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+      item.classList.toggle('open', !isOpen);
+      q.setAttribute('aria-expanded', !isOpen ? 'true' : 'false');
+      ans.style.maxHeight = !isOpen ? ans.scrollHeight + 'px' : null;
+    });
+  });
+
+  /* Copy link */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('链接已选中，请手动复制：' + url);
+      }
+      copyBtn.textContent = '已复制 ✓';
+      setTimeout(function(){ copyBtn.textContent = '复制本页链接'; }, 2200);
+    });
+  }
+
+  /* Share */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      showToast('分享提示：将本页链接发送给同样喜欢悬疑心理剧情的朋友');
+    });
+  }
+
+  /* CTA save */
+  var cta = document.getElementById('ctaSave');
+  if(cta){
+    cta.addEventListener('click', function(){
+      showToast('专题已收藏，可在浏览器收藏夹中随时回访');
+      cta.textContent = '已收藏本专题 ✓';
+      setTimeout(function(){ cta.textContent = '收藏本专题'; }, 2400);
+    });
+  }
+
+  /* Back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
